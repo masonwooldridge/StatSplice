@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StatSplice · Scoring Demo</title>
+<link rel="stylesheet" href="./src/styles.css">
+<script type="module" src="./src/app.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Engineering demo · Synthetic data</p>
+    <h1>StatSplice</h1>
+    <p>Draft fictional basketball players into ten stat slots. One reroll per draft. <a href="https://statsplice.com/">Play the published game with real seasons</a>.</p>
+  </header>
+  <section aria-labelledby="offer"><h2 id="offer">Current offer</h2>
+    <p id="status" aria-live="polite"></p>
+    <div id="controls"><button id="reroll">Reroll once</button><button id="reset">New draft</button><a id="replay" hidden>Replay this run</a></div>
+    <ul id="board" aria-label="Stat slots"></ul>
+  </section>
+</main>
+</body>
+</html>
